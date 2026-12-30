@@ -16,3 +16,11 @@
 
 ## 技術スタック
 HTML5 Canvas / Vanilla JavaScript
+
+## デモ
+
+https://toukanno.github.io/snake-game/
+
+## ライセンス
+
+[MIT License](LICENSE)
